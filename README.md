@@ -1,5 +1,5 @@
 **NVTOP**
-Plugin has version 3.4.0 of nvtop
+Plugin has version 4.0.0 of nvtop
 
 This plugin installs nvtop, a terminal-based GPU monitoring tool based on [Syllo/nvtop](https://github.com/Syllo/nvtop). Run it from a terminal on the server:
 
