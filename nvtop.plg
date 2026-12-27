@@ -4,7 +4,7 @@
 <!ENTITY author    "stormtroopercs">
 <!ENTITY version   "1.0.7">
 <!ENTITY pluginURL "https://raw.githubusercontent.com/stormtroopercs/unraid-nvtop/main/nvtop.plg">
-<!ENTITY txzURL    "https://github.com/stormtroopercs/unraid-nvtop/releases/download/&version;/nvtop-&version;-x86_64-1.txz">
+<!ENTITY txzURL    "https://github.com/stormtroopercs/unraid-nvtop/releases/download/&version;/nvtop-&version;-x86_64-1.txz?download=1">
 <!ENTITY plgPATH   "/boot/config/plugins/nvtop">
 <!ENTITY plgNAME   "nvtop-&version;-x86_64-1">
 ]>
